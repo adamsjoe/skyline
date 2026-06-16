@@ -2,8 +2,6 @@
 
 A 3D GitHub Skyline for your **local** git repositories. No API keys, no internet required — just point it at a repo and fly.
 
-![git-skyline preview: a 3D city of commit bars rising from a dark grid, coloured by author]
-
 ## Features
 
 - **3D interactive skyline** rendered with Three.js — drag to orbit, scroll to zoom
